@@ -151,6 +151,33 @@
                     0 0 0.6vh rgba(255, 241, 168, 0.35);
             }
 
+            .more-items {
+                position: relative;
+                text-align: center;
+                font-family: sans-serif;
+                color: #fff1a8;
+                padding: 0.9vh 1.2vh;
+                font-size: 2.05vh;
+                font-weight: 800;
+                letter-spacing: 0.09em;
+                text-transform: uppercase;
+                text-shadow:
+                    0 0.22vh 0.45vh rgba(0, 0, 0, 0.95),
+                    0 0 1.0vh rgba(255, 241, 168, 0.22);
+                margin: 0;
+            }
+
+            .more-items::before {
+                content: "";
+                position: absolute;
+                left: 10%;
+                right: 10%;
+                top: 0.55vh;
+                height: 2px;
+                background: linear-gradient(90deg, transparent, #fff1a8, #d4af37, #fff1a8, transparent);
+                opacity: 0.95;
+            }
+
             @media screen and (max-width: 520px) {
                 /* .items-grid {
                     grid-template-columns: repeat(1, 1fr);
@@ -293,13 +320,14 @@
                         <span class="game-rate">10%</span>
                     </div>
                 </section>
-
+                <p class="more-items">
+                    PLUS MANY MORE GAMES
+                </p>
                 <div class="label" aria-hidden="true">
                     <img src="assets/media/label2.png" class="img-fluid" alt />
                 </div>
             </div>
         </main>
-
         <script
             src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     </body>
