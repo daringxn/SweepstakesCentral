@@ -85,15 +85,7 @@
                 display: grid;
                 grid-template-columns: repeat(2, 1fr);
                 grid-template-rows: repeat(9, 1fr);
-                gap: 1.2vh;
-            }
-
-            .items-grid .btn {
-                height: 100%;
-                padding: 0 1.2vh;
-                font-size: 1.8vh;
-                line-height: 1.1;
-                border-radius: 0.75rem;
+                gap: 1vh;
             }
 
             .game-item {
@@ -107,6 +99,10 @@
                 padding: 0 1.2vh;
                 font-family: sans-serif;
                 color: #fff1a8;
+                background-color: rgba(0, 0, 0, 0.5) !important;
+                box-shadow:
+                    0 1.2vh 2.4vh rgba(0, 0, 0, 0.55),
+                    0 0.25vh 0.8vh rgba(0, 0, 0, 0.45);
             }
 
             .game-item::before {
@@ -139,6 +135,8 @@
                 white-space: nowrap;
                 text-align: left;
                 font-size: 1.9vh;
+                letter-spacing: 0.01em;
+                text-shadow: 0 0.18vh 0.35vh rgba(0, 0, 0, 0.85);
             }
 
             .game-rate {
@@ -146,6 +144,10 @@
                 margin-left: auto;
                 font-variant-numeric: tabular-nums;
                 font-size: 2.5vh;
+                font-weight: 600;
+                text-shadow:
+                    0 0.18vh 0.35vh rgba(0, 0, 0, 0.9),
+                    0 0 0.6vh rgba(255, 241, 168, 0.35);
             }
 
             @media screen and (max-width: 520px) {
