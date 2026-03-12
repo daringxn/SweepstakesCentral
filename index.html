@@ -59,6 +59,7 @@
                 width: 100%;
                 max-width: calc(0.67 * 100vh);
                 height: 100%;
+                position: relative;
                 display: flex;
                 flex-direction: column;
                 gap: 1.2vh;
@@ -178,6 +179,16 @@
                 height: 2px;
                 background: linear-gradient(90deg, transparent, #fff1a8, #d4af37, #fff1a8, transparent);
                 opacity: 0.95;
+            }
+
+            .bam {
+                position: absolute;
+                right: 1vh;
+                bottom: 1vh;
+                width: 16vh;
+                height: auto;
+                z-index: 5;
+                pointer-events: none;
             }
 
             @media screen and (max-width: 520px) {
@@ -328,6 +339,8 @@
                 <div class="label" aria-hidden="true">
                     <img src="assets/media/label2.png" class="img-fluid" alt />
                 </div>
+
+                <img src="assets/media/bam.png" class="bam" alt="" />
             </div>
         </main>
         <script
